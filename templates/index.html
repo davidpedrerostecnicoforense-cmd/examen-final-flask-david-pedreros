@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}Menú Principal - David Pedreros Acuña{% endblock %}
+
+{% block content %}
+<div class="home-wrapper">
+    <header class="header-info">
+        <h1>David Pedreros Acuña</h1>
+        <h2>Examen de Ramo "PROGRAMACIÓN WEB"</h2>
+        <p>4° Bimestre &bull; Instituto Profesional IPLACEX</p>
+        <p class="carrera">Carrera: Ingeniería en Informática</p>
+    </header>
+
+    <div class="menu-container">
+        <a href="{{ url_for('ejercicio1') }}" class="btn-menu btn-ej1">
+            Ejercicio 1
+        </a>
+        <a href="{{ url_for('ejercicio2') }}" class="btn-menu btn-ej2">
+            Ejercicio 2
+        </a>
+    </div>
+</div>
+{% endblock %}
